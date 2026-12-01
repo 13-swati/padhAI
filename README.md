@@ -1,5 +1,4 @@
-padhAI – Adaptive Learning Platform 
-
+padhAI 
 Built for the way you learn.
 
 Project Overview
