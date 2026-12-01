@@ -2,6 +2,8 @@ padhAI – Adaptive Learning Platform
 
 Built for the way you learn.
 
+Project Overview
+
 padhAI is an AI-inspired adaptive learning platform designed to make education more accessible, personalized, and engaging for every student, especially learners with Dyslexia and ADHD.
 
 The platform provides different learning experiences based on individual learning needs, helping students learn comfortably at their own pace.
